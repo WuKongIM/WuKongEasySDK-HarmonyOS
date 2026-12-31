@@ -12,7 +12,7 @@ function etsResolverPlugin() {
     name: 'harmony-ets-resolver',
     enforce: 'pre' as const,
     resolveId(source: string, importer?: string) {
-      if (source === '@wukong/easysdk') {
+      if (source === '@wukongim/easysdk') {
         return path.join(repoRoot, 'easysdk/Index.ets');
       }
       if (source.endsWith('HarmonyPlatformAdapter') || source.endsWith('HarmonyPlatformAdapter.ets')) {

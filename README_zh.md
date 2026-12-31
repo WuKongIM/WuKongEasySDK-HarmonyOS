@@ -1,4 +1,4 @@
-# WuKongEasySDK 鸿蒙版 (`@wukong/easysdk`)
+# WuKongEasySDK 鸿蒙版 (`@wukongim/easysdk`)
 
 [English Documentation](./README.md)
 
@@ -6,7 +6,7 @@
 
 ## 核心特性
 
-- **严格 ArkTS（API 12+）**：基于 `@kit.NetworkKit`、`@kit.ArkTS`、`@kit.PerformanceAnalysisKit` 实现，零第三方运行时依赖，根入口 `@wukong/easysdk` 一站导出全部公开类型。
+- **严格 ArkTS（API 12+）**：基于 `@kit.NetworkKit`、`@kit.ArkTS`、`@kit.PerformanceAnalysisKit` 实现，零第三方运行时依赖，根入口 `@wukongim/easysdk` 一站导出全部公开类型。
 - **共享单例与独立实例**：支持 `WuKongEasySDK.getInstance()` 进程单例，也支持 `WuKongEasySDK.createInstance()` 创建相互独立的连接实例。
 - **原生流式回复支持**：提供强类型 `SendOptions`、`MessageSetting({ stream: true })`、可选 v3 `AgentRouting`，以及自动解码 JSON 字符串且绝不发 `recvack` 的 `onCustomEvent`。
 - **健壮连接生命周期**：连接代际隔离（generation fence）、握手+鉴权全阶段超时、心跳保活（超时关闭码 `4000`）、有界在途请求背压与指数退避重连。
@@ -26,7 +26,7 @@
 ## 安装
 
 ```bash
-ohpm install @wukong/easysdk@1.0.0
+ohpm install @wukongim/easysdk@1.0.0
 ```
 
 ## 快速接入
@@ -44,7 +44,7 @@ import {
   WuKongConfig,
   WuKongEasySDK,
   WuKongError
-} from '@wukong/easysdk';
+} from '@wukongim/easysdk';
 
 const sdk = WuKongEasySDK.createInstance();
 sdk.init(

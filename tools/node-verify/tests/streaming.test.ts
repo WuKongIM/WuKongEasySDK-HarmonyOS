@@ -10,7 +10,7 @@ import {
   WuKongEasySDK,
   WuKongError,
   WuKongErrorCode
-} from '@wukong/easysdk';
+} from '@wukongim/easysdk';
 import { MockPlatformHarness } from '../mock-platform-adapter';
 
 describe('Streaming protocol & CustomEvent contract', () => {

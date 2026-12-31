@@ -66,7 +66,7 @@ declare function clearInterval(id?: number): void;
       types: [],
       baseUrl: stageDir,
       paths: {
-        '@wukong/easysdk': ['easysdk/Index.ts']
+        '@wukongim/easysdk': ['easysdk/Index.ts']
       }
     },
     include: [
@@ -89,7 +89,7 @@ declare function clearInterval(id?: number): void;
       skipLibCheck: true,
       baseUrl: stageDir,
       paths: {
-        '@wukong/easysdk': ['easysdk/Index.ts'],
+        '@wukongim/easysdk': ['easysdk/Index.ts'],
         'vitest': [path.join(rootDir, 'node_modules/vitest')],
         'ws': [path.join(rootDir, 'node_modules/@types/ws')]
       },

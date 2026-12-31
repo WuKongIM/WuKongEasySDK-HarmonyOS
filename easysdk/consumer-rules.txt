@@ -1,4 +1,4 @@
-# Consumer proguard/arkguard rules for @wukong/easysdk
+# Consumer proguard/arkguard rules for @wukongim/easysdk
 -keep-property-name
 jsonrpc
 method

@@ -9,7 +9,7 @@ struct Index {
         .fontColor('#111827')
         .margin({ top: 32 })
 
-      Text('@wukong/easysdk · HarmonyOS NEXT (API 12+)')
+      Text('@wukongim/easysdk · HarmonyOS NEXT (API 12+)')
         .fontSize(14)
         .fontColor('#6B7280')
 

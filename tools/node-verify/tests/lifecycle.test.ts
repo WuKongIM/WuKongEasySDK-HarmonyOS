@@ -14,7 +14,7 @@ import {
   WuKongError,
   WuKongErrorCode,
   WuKongReasonCode
-} from '@wukong/easysdk';
+} from '@wukongim/easysdk';
 import { MockPlatformHarness } from '../mock-platform-adapter';
 
 afterEach(() => {

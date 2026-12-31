@@ -12,7 +12,7 @@ import {
   WuKongInvalidChannelError,
   WuKongProtocolError,
   WuKongReasonCode
-} from '@wukong/easysdk';
+} from '@wukongim/easysdk';
 import { JsonRpcProtocol } from '../../../easysdk/src/main/ets/internal/JsonRpcProtocol.ets';
 import { NodeCodecAdapter } from '../node-platform-adapter';
 

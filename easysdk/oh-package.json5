@@ -1,5 +1,5 @@
 {
-  "name": "@wukong/easysdk",
+  "name": "@wukongim/easysdk",
   "version": "1.0.0",
   "description": "Lightweight HarmonyOS NEXT WebSocket JSON-RPC EasySDK for WuKongIM with online messaging, streaming send options, and CustomEvent support.",
   "main": "Index.ets",

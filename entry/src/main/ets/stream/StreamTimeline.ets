@@ -1,4 +1,4 @@
-import { EventNotification, Message } from '@wukong/easysdk';
+import { EventNotification, Message } from '@wukongim/easysdk';
 
 const MAX_ROWS: number = 40;
 const MAX_TEXT_CHARS: number = 16384;

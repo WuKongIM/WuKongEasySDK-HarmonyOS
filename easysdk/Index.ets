@@ -1,4 +1,4 @@
-// Public entry point for @wukong/easysdk (HarmonyOS NEXT API 12+)
+// Public entry point for @wukongim/easysdk (HarmonyOS NEXT API 12+)
 
 export { WuKongEasySDK } from './src/main/ets/WuKongEasySDK';
 export {

@@ -10,7 +10,7 @@ import {
   WuKongChannelType,
   WuKongConfig,
   WuKongEasySDK
-} from '@wukong/easysdk';
+} from '@wukongim/easysdk';
 import { MockPlatformHarness } from '../mock-platform-adapter';
 
 describe('Logging security & public model redaction', () => {

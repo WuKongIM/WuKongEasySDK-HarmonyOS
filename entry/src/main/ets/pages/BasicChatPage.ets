@@ -8,7 +8,7 @@ import {
   WuKongConfig,
   WuKongEasySDK,
   WuKongError
-} from '@wukong/easysdk';
+} from '@wukongim/easysdk';
 import { DevHttpClient } from '../demo/DevHttpClient';
 
 const MAX_DISPLAY_ITEMS: number = 100;

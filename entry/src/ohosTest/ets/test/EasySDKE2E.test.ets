@@ -12,7 +12,7 @@ import {
   WuKongConfig,
   WuKongEasySDK,
   WuKongReasonCode
-} from '@wukong/easysdk';
+} from '@wukongim/easysdk';
 import { buildTextSnapshotPayload, DemoHarmonyCodec, DevHttpClient, StreamEventTarget } from '../../../main/ets/demo/DevHttpClient';
 import { StreamTimeline } from '../../../main/ets/stream/StreamTimeline';
 

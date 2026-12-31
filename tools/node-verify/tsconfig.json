@@ -9,7 +9,7 @@
     "skipLibCheck": true,
     "allowArbitraryExtensions": true,
     "paths": {
-      "@wukong/easysdk": ["../../easysdk/Index.ets"]
+      "@wukongim/easysdk": ["../../easysdk/Index.ets"]
     },
     "typeRoots": ["./node_modules/@types", "./harmony-kit-stubs"]
   },

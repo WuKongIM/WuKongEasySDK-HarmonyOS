@@ -1,11 +1,11 @@
 # Changelog
 
-All notable changes to WuKongEasySDK for HarmonyOS (`@wukong/easysdk`) will be documented in this file.
+All notable changes to WuKongEasySDK for HarmonyOS (`@wukongim/easysdk`) will be documented in this file.
 
 ## [1.0.0] - 2026-12-31
 
 ### Added
-- Initial HarmonyOS NEXT (API 12+) ArkTS HAR library (`@wukong/easysdk`) implementing WuKongIM WebSocket JSON-RPC 2.0 messaging.
+- Initial HarmonyOS NEXT (API 12+) ArkTS HAR library (`@wukongim/easysdk`) implementing WuKongIM WebSocket JSON-RPC 2.0 messaging.
 - Process-shared singleton (`WuKongEasySDK.getInstance()`) and independently owned peers (`WuKongEasySDK.createInstance()`).
 - Strongly-typed event subscription API (`onConnect`, `onDisconnect`, `onMessage`, `onCustomEvent`, `onError`, `onSendAck`, `onReconnecting`) with opaque `EventListenerToken` cleanup.
 - Typed streaming base-message sending (`SendOptions` + `MessageSetting({ stream: true })`), optional v3 `AgentRouting`, and online `EventNotification` (`CustomEvent`) decoding without sending `recvack`.

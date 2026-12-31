@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { EventNotification } from '@wukong/easysdk';
+import { EventNotification } from '@wukongim/easysdk';
 import { StreamTimeline } from '../../../entry/src/main/ets/stream/StreamTimeline.ets';
 import { NodeCodecAdapter } from '../node-platform-adapter';
 

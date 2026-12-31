@@ -8,7 +8,7 @@ import {
   WuKongChannelType,
   WuKongConfig,
   WuKongEasySDK
-} from '@wukong/easysdk';
+} from '@wukongim/easysdk';
 import { buildTextSnapshotPayload, DemoHarmonyCodec, DevHttpClient, StreamEventTarget } from '../demo/DevHttpClient';
 import { StreamRow, StreamTimeline } from '../stream/StreamTimeline';
 

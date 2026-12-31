@@ -16,7 +16,7 @@ import {
   WuKongDeviceFlag,
   WuKongEasySDK,
   WuKongReasonCode
-} from '@wukong/easysdk';
+} from '@wukongim/easysdk';
 import { StreamTimeline } from '../../../entry/src/main/ets/stream/StreamTimeline.ets';
 import { createNodePlatformRuntime, NodeCodecAdapter } from '../node-platform-adapter';
 

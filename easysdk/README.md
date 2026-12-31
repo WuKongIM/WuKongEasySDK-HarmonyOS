@@ -1,4 +1,4 @@
-# `@wukong/easysdk` — WuKongEasySDK for HarmonyOS
+# `@wukongim/easysdk` — WuKongEasySDK for HarmonyOS
 
 Lightweight HarmonyOS NEXT (API 12+) ArkTS HAR library for [WuKongIM](https://github.com/WuKongIM/WuKongIM) real-time messaging over WebSocket JSON-RPC 2.0.
 
@@ -7,7 +7,7 @@ Full source, Chinese documentation, demo HAP (`entry`), and CI test suite live i
 
 ## Features
 
-- **Strict ArkTS (API 12+)**: Built on `@kit.NetworkKit`, `@kit.ArkTS`, and `@kit.PerformanceAnalysisKit` with zero third-party runtime dependencies and single root export (`@wukong/easysdk`).
+- **Strict ArkTS (API 12+)**: Built on `@kit.NetworkKit`, `@kit.ArkTS`, and `@kit.PerformanceAnalysisKit` with zero third-party runtime dependencies and single root export (`@wukongim/easysdk`).
 - **Singleton & Independent Peers**: Use `WuKongEasySDK.getInstance()` for a shared connection or `WuKongEasySDK.createInstance()` for isolated connections.
 - **Durable AI Streaming Ready**: Typed `SendOptions` + `MessageSetting({ stream: true })`, optional WuKongIM v3 `AgentRouting`, and online `EventNotification` (`onCustomEvent`) decoding without sending `recvack`.
 - **Resilient Transport**: Generation-fenced WebSocket lifecycle, full-phase connection timeout, heartbeat keepalive (close code `4000` on pong timeout), bounded in-flight backpressure, and exponential backoff reconnection with jitter.
@@ -27,7 +27,7 @@ Full source, Chinese documentation, demo HAP (`entry`), and CI test suite live i
 ## Installation
 
 ```bash
-ohpm install @wukong/easysdk@1.0.0
+ohpm install @wukongim/easysdk@1.0.0
 ```
 
 ## Quick Start
@@ -45,7 +45,7 @@ import {
   WuKongConfig,
   WuKongEasySDK,
   WuKongError
-} from '@wukong/easysdk';
+} from '@wukongim/easysdk';
 
 const sdk = WuKongEasySDK.createInstance();
 sdk.init(
@@ -95,7 +95,7 @@ sdk.destroy();
 ## Streaming Replies (`SendOptions` + `onCustomEvent`)
 
 ```arkts
-import { MessageSetting, SendOptions, WuKongChannelType, MessagePayload } from '@wukong/easysdk';
+import { MessageSetting, SendOptions, WuKongChannelType, MessagePayload } from '@wukongim/easysdk';
 
 const ack = await producer.send(
   'room-42',
