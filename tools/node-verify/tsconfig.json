@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noImplicitAny": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "allowArbitraryExtensions": true,
+    "paths": {
+      "@wukong/easysdk": ["../../easysdk/Index.ets"]
+    },
+    "typeRoots": ["./node_modules/@types", "./harmony-kit-stubs"]
+  },
+  "include": [
+    "./harmony-kit-stubs/**/*.d.ts",
+    "../../easysdk/Index.ets",
+    "../../easysdk/src/main/ets/**/*.ets",
+    "../../entry/src/main/ets/stream/StreamTimeline.ets",
+    "./node-platform-adapter.ts",
+    "./mock-platform-adapter.ts",
+    "./tests/**/*.ts"
+  ]
+}

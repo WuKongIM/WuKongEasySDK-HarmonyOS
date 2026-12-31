@@ -1,0 +1,7 @@
+build/
+BuildProfile.ets
+.hvigor/
+oh_modules/
+src/test/
+src/ohosTest/
+*.log

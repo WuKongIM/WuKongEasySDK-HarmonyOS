@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "WuKongEasySDK HarmonyOS Demo"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "WuKongEasySDK Demo Entry"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "WuKongEasySDK"
+    }
+  ]
+}

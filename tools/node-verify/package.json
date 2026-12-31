@@ -1,0 +1,20 @@
+{
+  "name": "wukong-easysdk-harmonyos-verify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "node ./typecheck.mjs",
+    "lint:arkts": "node ./arkts-lint-check.mjs",
+    "test": "vitest run --exclude tests/e2e-wukongim.test.ts",
+    "test:e2e": "vitest run tests/e2e-wukongim.test.ts",
+    "test:all": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/ws": "^8.5.13",
+    "typescript": "^5.7.2",
+    "vitest": "^3.2.4",
+    "ws": "^8.21.3"
+  }
+}
