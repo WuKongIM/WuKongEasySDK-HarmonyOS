@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "description": "Lightweight HarmonyOS NEXT WebSocket JSON-RPC EasySDK for WuKongIM with online messaging, streaming send options, and CustomEvent support.",
   "main": "Index.ets",
-  "author": "WuKongIM",
+  "author": {
+    "name": "WuKongIM",
+    "url": "https://githubim.com/"
+  },
   "license": "Apache-2.0",
   "keywords": [
     "wukongim",
